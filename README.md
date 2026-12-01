@@ -23,7 +23,18 @@ Desenvolver uma base única de hardware (painel elétrico) e software (CLP/IHM) 
 ## 📂 Estrutura do Repositório
 - `controle_osmose_reversa.st` — Código-fonte completo em Texto Estruturado (IEC 61131-3) com máquina de estados e intertravamentos.
 - `docs/` — Matriz de Intertravamentos (Causa x Efeito), Tabela de Parâmetros da IHM e Diagrama de Estados.
+## 📄 Apresentação Técnica e Diagramas
 
+👉 **[Clique aqui para abrir ou baixar o Estudo de Caso Completo em PDF](Estudo_de_Caso_Osmose_Reversa.pdf)**
+
+### 1. Matriz de Intertravamentos (Causa x Efeito)
+![Matriz de Intertravamentos](Matriz%20de%20intertravamentos.png)
+
+### 2. Parâmetros Configuráveis na IHM
+![Parâmetros Configuráveis na IHM](Parâmetros%20configuráveis%20na%20IHM.png)
+
+### 3. Máquina de Estados — Lógica do CLP
+![Máquina de Estados](Máquina%20de%20estados%20—%20lógica%20do%20CLP.png)
 ---
 **Autor:** Jefferson Carlos B. dos Santos  
 *Consultor de Negócios e Tecnologia | Projetos Elétricos & Automação Industrial*
